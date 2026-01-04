@@ -1,0 +1,61 @@
+/* Background */
+.bg-container {
+  background-image: linear-gradient(#e2a139, #f9d423);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.card-container {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 40px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+}
+
+/* Heading */
+.card-container h1 {
+  color: #a35200;
+  margin-bottom: 10px;
+}
+
+/* Sub text */
+.card-container p {
+  color: #334155;
+  margin: 8px 0;
+}
+
+/* Image */
+img {
+  width: 150px;
+  margin: 20px 0;
+}
+
+/* Button */
+.button-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+button {
+  background-color: #f9d423;
+  color: #a35200;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+/* Counts container */
+.list-of-paragraphs {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 500;
+}
